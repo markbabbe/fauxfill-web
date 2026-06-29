@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Insider Radar — Privacy Policy</title>
+  <style>
+    body { font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+           max-width: 720px; margin: 48px auto; padding: 0 20px; color: #1f2330; }
+    h1 { font-size: 26px; } h2 { font-size: 19px; margin-top: 28px; }
+    .muted { color: #6b7280; font-size: 14px; }
+    code { background: #f2f3f7; padding: 1px 5px; border-radius: 4px; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <h1>Insider Radar — Privacy Policy</h1>
+  <p class="muted">Last updated: 29 June 2026</p>
+
+  <p>
+    Insider Radar ("the extension") shows recent insider transactions (SEC Form 4
+    filings) for a stock you look up. This policy explains how it handles data.
+  </p>
+
+  <h2>Data we collect: none</h2>
+  <p>
+    Insider Radar does <strong>not</strong> collect, store, transmit, sell, or
+    share any personal data. It has no analytics, no tracking, no advertising, and
+    no third-party services, and we (the developer) never receive any of your data.
+  </p>
+
+  <h2>Network requests</h2>
+  <p>
+    To show filings, the extension fetches data directly from the U.S. Securities
+    and Exchange Commission's public EDGAR system at <code>sec.gov</code>. The only
+    information sent in those requests is the stock ticker / company you look up
+    (or that is auto-detected from the stock page you're viewing), as part of the
+    standard public-filing URL. Requests go only to <code>sec.gov</code> — to no
+    other server, and to nothing operated by us.
+  </p>
+
+  <h2>Local storage</h2>
+  <p>
+    To stay fast and reduce load on SEC servers, the extension caches the public
+    ticker-to-company list and recent lookup results using Chrome's
+    <code>storage</code> API. This cache lives on your device and is never sent
+    anywhere.
+  </p>
+
+  <h2>Permissions</h2>
+  <ul>
+    <li><strong>activeTab</strong> — to read the URL of the stock page you're
+      viewing so the ticker can be auto-detected. Page content is not read.</li>
+    <li><strong>storage</strong> — to cache public filing data locally (above).</li>
+    <li><strong>access to sec.gov</strong> — to fetch the public SEC filings shown.</li>
+  </ul>
+
+  <h2>Not investment advice</h2>
+  <p>
+    Insider Radar presents public SEC data for informational purposes only. It is
+    not investment advice and is not a recommendation to buy or sell any security.
+  </p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy? Contact: <strong>babbemark@gmail.com</strong></p>
+</body>
+</html>
